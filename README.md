@@ -35,3 +35,9 @@ Availabe Translations :
   <img src="screenshots/Google Pixel 4 XL Screenshot 7.png" width="250" />
   <img src="screenshots/Google Pixel 4 XL Screenshot 8.png" width="250" />
 </p>
+
+## License
+
+The app's source code is open source under the [MIT License](LICENSE). You are free to use, change and share it, as long as you keep the copyright notice crediting Faheem Jafar.
+
+The Quran text, translations, recitations and fonts belong to their respective owners and remain under their own terms.
